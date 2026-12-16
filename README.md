@@ -4,7 +4,7 @@ for AEM
 > **Test Repository**: This is a test repository for demonstration purposes.
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
+- Preview: https://main--frescopa26--kroboz.aem.page/
 - Live: https://main--{repo}--{owner}.aem.live/
 
 ## Documentation
